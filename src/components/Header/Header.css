@@ -1,0 +1,21 @@
+.header {
+    background-image: url('header_img.png');
+}
+
+.text-shadow-black {
+  text-shadow: 3px 3px 12px rgba(0, 0, 0, 0.5);  /* stronger */
+}
+
+.textcontent{
+  animation: fadein 1s ease-in;
+}
+
+@keyframes fadein {
+  0%{
+    opacity: 0;
+  }
+  100%{
+    opacity: 1;
+  }
+}
+
